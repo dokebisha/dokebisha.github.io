@@ -1,0 +1,34 @@
+# dokebisha (도깨비사 / どけび社)
+
+> 계절과 도시를 기록하는 1인 리틀프레스 도깨비사. dokebisha is a one-person little press chronicling seasons and cities. 季節と街を記録する、ひとり出版社 どけび社。
+
+2025년 3월에 시작해 종이책과 굿즈를 만들고, 한국과 일본의 북페어에 참가합니다. 온라인서점(교보문고·알라딘·예스24) 유통은 『안녕 한국 365일』만 해당하며, 나머지 책은 네이버 스마트스토어와 트웬티에서 판매합니다.
+
+## Main
+- [dokebisha](https://dokebisha.github.io/): books, goods, projects, shop, appearances, about
+- [안녕 한국 365일](https://dokebisha.github.io/books/annyeong-hanguk-365/): 조조(JOJO) 지음, 도깨비사, 2026-06-24, ISBN 9791199226739, 384쪽, 33,000원
+
+## Books
+- [낯선 인천 배다리](https://dokebisha.github.io/books/baedari/)
+- [까마귀일기](https://dokebisha.github.io/books/crow/)
+- [다방독서](https://dokebisha.github.io/books/dabang/)
+- [낯선 군산](https://dokebisha.github.io/books/gunsan/)
+- [낯선 군산 1](https://dokebisha.github.io/books/gunsan1/)
+- [낯선 광주](https://dokebisha.github.io/books/gwangju/)
+- [병원밥](https://dokebisha.github.io/books/hospital/)
+- [제주 함께 쓰기](https://dokebisha.github.io/books/jeju/)
+- [낯선 전주](https://dokebisha.github.io/books/jeonju/)
+- [하루 한 조각 도자기 일기](https://dokebisha.github.io/books/pottery/)
+- [한일 계절 이야기](https://dokebisha.github.io/books/seasons/)
+- [낯선 서울](https://dokebisha.github.io/books/seoul/)
+
+## Works
+- [낯선 고흥](https://dokebisha.github.io/works/goheung/)
+- [도깨비사 2027 달력](https://dokebisha.github.io/works/calendar-2027/)
+
+## Newsletters
+- [조조의 까마귀일기](https://crowdiary.stibee.com/)
+- [도깨비사의 계절편지](https://dokebisha.stibee.com/)
+
+## Social
+- Instagram @dokebisha / X @dokebisha / YouTube @dokebisha
