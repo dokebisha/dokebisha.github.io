@@ -4,9 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>dokebisha 도깨비사 — 계절과 도시를 기록하는 1인 리틀프레스</title>
-  <meta name="google-site-verification" content="-kLGgFiYFrl5DW6xy1kBhS_ccPgcmqXE1NhAB44iX1E" />
-  <meta name="naver-site-verification" content="718eb3b940c6b9d170d73dc161e68a71bd4765e9" />
-  <meta name="description" content="계절과 도시를 기록하는 1인 리틀프레스 도깨비사(dokebisha). 일상의 풍경과 문화를 글과 그림으로 기록하고 다양한 형태로 전합니다.">
+  <meta name="description" content="계절과 도시를 기록하는 1인 리틀프레스 도깨비사(dokebisha). 『안녕 한국 365일』 등 종이책과 굿즈를 만듭니다. A one-person little press chronicling seasons and cities.">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
@@ -229,6 +227,11 @@
       section { padding: 40px 0; }
     }
   .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+    .cta-b { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 40px; }
+    .cta-b a { font-size: 14px; line-height: 1; padding: 13px 20px; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); }
+    .cta-b a.main { background: var(--ink); color: var(--paper); }
+    .cta-b a:hover { text-decoration: none; background: var(--ink); color: var(--paper); }
+    @media (max-width: 600px) { .cta-b a { flex: 1 1 100%; text-align: center; padding: 15px 20px; } }
   </style>
 </head>
 <body>
@@ -252,6 +255,7 @@
   <main>
 
     <section id="books" aria-labelledby="books-title">
+      <div class="cta-b"><a class="main" href="https://twenty.style/profile/dokebisha" target="_blank" rel="noopener noreferrer">책과 달력 구매하기 ↗</a><a href="#about">무료 뉴스레터 구독하기</a></div>
       <h2 id="books-title">Books</h2>
       <h3 class="grp">ISBN</h3>
       <ul class="grid">
@@ -263,7 +267,6 @@
       </ul>
       <h3 class="grp">No ISBN</h3>
       <ul class="grid">
-        <li><a href="/books/jeolla-minye/"><img class="bookcover" src="images/books/jeolla-minye.webp" loading="lazy" alt="전라도 민예여행"><span class="bt">전라도 민예여행</span></a></li>
         <li><a href="/books/dabang/"><img class="bookcover" src="images/books/dabang.webp" loading="lazy" alt="다방독서 喫茶読書"><span class="bt">다방독서</span></a></li>
         <li><a href="/books/seoul/"><img class="bookcover fit" src="images/books/seoul.webp" loading="lazy" alt="낯선 서울"><span class="bt">낯선 서울</span></a></li>
         <li><a href="/books/gunsan1/"><img class="bookcover" src="images/books/gunsan1.webp" loading="lazy" alt="낯선 군산 1"><span class="bt">낯선 군산 1</span></a></li>
@@ -451,6 +454,12 @@
         <h3>JOJO</h3>
         <div class="about-body">
           <p>조조(JOJO)는 글을 쓰고 이미지를 만듭니다. 도깨비사를 혼자 운영하고 있습니다. 매일의 기록은 뉴스레터 〈조조의 까마귀일기〉로 보냅니다.</p>
+        </div>
+
+        <h3>Newsletter</h3>
+        <div class="about-body">
+          <p>〈조조의 까마귀일기〉<br><span style="font-size:14px;color:var(--muted)">거의 매일 · 한일대역 · 무료</span> <a class="ul" href="https://crowdiary.stibee.com/subscribe" target="_blank" rel="noopener noreferrer">구독하기 ↗</a></p>
+          <p>〈도깨비사의 계절편지〉<br><span style="font-size:14px;color:var(--muted)">24절기마다 · 무료</span> <a class="ul" href="https://dokebisha.stibee.com/subscribe" target="_blank" rel="noopener noreferrer">구독하기 ↗</a></p>
         </div>
 
         <h3>Contact</h3>
